@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdf6ec;
+  color: #1b1b1b;
+}
+
+header {
+  background-color: #008080;
+  color: white;
+  padding: 15px;
+}
+
+header nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+header nav ul li {
+  display: inline;
+  margin-right: 15px;
+}
+
+header nav ul li a {
+  color: white;
+  background-color: #ff8c00;
+  padding: 5px 10px;
+}
+
+.page-layout {
+  display: flex;
+}
+
+aside {
+  background-color: #ff8c00;
+  color: white;
+  padding: 10px;
+  width: 150px;
+  border-radius: 10px;
+}
+
+aside nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside nav ul li a {
+  color: white;
+}
+
+main {
+  padding: 10px;
+}
+
+section {
+  border: 1px solid #008080;
+  padding: 15px;
+  margin: 10px;
+}
+
+section img {
+  max-width: 100%;
+}
+
+.riddle-answer {
+  background-color: #ffe6cc;
+  padding: 10px;
+}
